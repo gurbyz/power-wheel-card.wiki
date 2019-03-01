@@ -6,10 +6,10 @@ Use the latest version. Don't be fooled by the cache. Use the debug info that th
 ## Before submitting an issue report, please follow all the steps
 
 ### Step 1: Check if you use the latest version of the card
-Because the cards are improving version by version your issue may have been resolved already in a next version of the card. You can check the latest version [here](https://github.com/gurbyz/custom-cards-lovelace/releases). You can check which version you are using in a couple of ways:
-- By looking into the first few lines of the code.
-- By using the [custom_updater](https://github.com/custom-components/custom_updater) custom component (for advanced users).
-- By enabling the *debug mode* and look in the dev console of your browser. You can enable the *debug mode* by supplying an extra parameter to the config of the card: `debug: true`.
+Because the cards are improving version by version your issue may have been resolved already in a next version of the card. You can check the latest version [here](https://github.com/gurbyz/custom-cards-lovelace/releases). You have some options to check which version you are using:
+- Look into the first few lines of the code in the `.js` file of the card. Or:
+- Use the [custom_updater](https://github.com/custom-components/custom_updater) custom component (for advanced users). Click the `Check` button in the `tracker-card` and compare versions. Or:
+- Enable *debug mode* and look in the dev console of your browser. You can enable the *debug mode* by supplying an extra parameter to the config of the card: `debug: true`. (This option also helps for step 2 and 3 so why not choose it. ;-) )
 
 ### Step 2: Check if you don't use a old cached version of the card
 Nb. Refreshing your browser is not enough! Nb. Refreshing Lovelace (button in upper right corner) is not enough! After each change in the code of the card you have to perform an action to tell the browser to skip the cached version of the card. This is needed e.g. if you copy a new version of the code into the `.js` file. But it's also needed if you make custom changes in the code of the card. And don't forget to do it when you recover a previous version of your HA. In all cases you could end up using an old cached version of the card.
