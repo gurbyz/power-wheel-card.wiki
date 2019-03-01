@@ -28,4 +28,4 @@ You can enable the debug mode by supplying an extra parameter to the config of t
 Sometimes you're not the first one with the issue. You can search in [this forum topic](https://community.home-assistant.io/t/lovelace-power-wheel-card/82374) for `power-wheel-card` and search in the open and closed issues [here](https://github.com/gurbyz/custom-cards-lovelace/issues?utf8=%E2%9C%93&q=is%3Aissue).
 
 ### Step 5: Report the issue
-If nothing helped, then please submit an issue report. Please fill in the complete template, even if it sounds irrelevant to you. You can upload a screenshot if you think that's relevant. Submit the report [here](https://github.com/gurbyz/custom-cards-lovelace/issues/new/choose).
+If nothing helped, then please submit an issue report. Please fill in the complete template, even if it sounds irrelevant to you. You can upload a screenshot if you think that's relevant. Submit the report [here](https://github.com/gurbyz/custom-cards-lovelace/issues/new/choose) and please choose for `Bug report`.
