@@ -1,5 +1,10 @@
 You could have run into an issue with a custom card. Please be sure to have followed these steps **before** you submit an issue report. It can save you and me a lot of time.
 
+## TL;DR
+Use the latest version. Don't be fooled by the cache. Use the debug info that the card can supply. Search the forum topic and in issue reports for similar issues.
+
+## Before submitting an issue report, please follow all the steps
+
 ### Step 1: Check if you use the latest version of the card
 Because the cards are improving version by version your issue may have been resolved already in a next version of the card. You can check the latest version [here](https://github.com/gurbyz/custom-cards-lovelace/releases). You can check which version you are using in a couple of ways:
 - By looking into the first few lines of the code.
@@ -19,7 +24,7 @@ When the card operates in *debug mode* you get extra information in the *dev con
 
 You can enable the debug mode by supplying an extra parameter to the config of the card: `debug: true`.
 
-### Step 4: Search if other ran into the same issue before you
+### Step 4: Search if others ran into the same issue before you
 Sometimes you're not the first one with the issue. You can search in [this forum topic](https://community.home-assistant.io/t/lovelace-power-wheel-card/82374) for `power-wheel-card` and search in the open and closed issues [here](https://github.com/gurbyz/custom-cards-lovelace/issues?utf8=%E2%9C%93&q=is%3Aissue).
 
 ### Step 5: Report the issue
